@@ -63,11 +63,12 @@ async function card(id,w,h,alt,draw,url=''){
  }
 }
 await card('header',1280,420,`${c.name} | ${c.role} | ${c.location}`,dark=>{
- const shades=dark?['#303030','#494949','#666666','#888888','#AAAAAA','#D8D8D8','#FFFFFF']:['#000000','#222222','#454545','#666666','#929292','#BEBEBE','#DFDFDF']
+ const shades=['#303030','#494949','#666666','#888888','#AAAAAA','#D8D8D8','#FFFFFF']
+ if(!dark) rect(31,30,361,361,'#080808',2,0)
  for(let i=0;i<1600;i++){
   const x=i%40,y=Math.floor(i/40),j=i*4
   const l=.299*pixels[j]+.587*pixels[j+1]+.114*pixels[j+2]
-  rect(32+9*x,31+9*y,8,8,pixels[j+3]<128?q[0]:shades[Math.min(6,Math.floor(l/33))],1.6,(x+y)*19)
+  rect(32+9*x,31+9*y,8,8,pixels[j+3]<128?'#1C1C1C':shades[Math.min(6,Math.floor(l/33))],1.6,(x+y)*19)
  }
  text(438,66,c.name.toUpperCase(),24);text(1236,66,c.openToWork?'[ OPEN TO WORK ]':'@'+c.username,21,accent,'end')
  const name=c.shortName.trim().toUpperCase();if(!/^[A-Z ]{1,12}$/.test(name))throw Error('Use up to 12 A-Z letters or spaces')
