@@ -1,35 +1,17 @@
-<img src="assets/header.gif" width="100%" alt="Mr Alizade — Full-stack developer and aspiring AI engineer. I don't just write code. I build experiences.">
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img width="100%" alt="Abolfazl Alizade | Web developer exploring automation and AI agents | Iran" src="profile/cards/header-light.svg"></picture></p>
 
-## 01 / About me
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" alt="About: Build a pixel-art GitHub profile with Node.js — Dec 2026; Explore business automation and AI agents with n8n — Ongoing; Publish my first team website on GitHub — Dec 2026; Start learning web development — ~2024" src="profile/cards/about-light.svg"></picture></p>
 
-I'm **Abolfazl Alizade**, a web developer based in Iran. I started coding two years ago because I wanted to build the interface details I pictured in my head. Today, I'm especially interested in how a website can help a business grow, from the first click to the follow-up after a customer gets in touch.
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img width="100%" alt="HTML, CSS, JavaScript, PHP, React, MySQL, VS Code, Git, n8n, WordPress, Elementor" src="profile/cards/stack-light.svg"></picture></p>
 
-```text
-$ git log --oneline --learning-path
-● HEAD   Deepening my React and PHP skills
-│
-● LAB    Exploring n8n workflows and AI agents for business automation
-│
-● NEXT   Learn to build native iOS apps
-```
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" alt="Sample data: Commits 527, PRs 23, Issues 12, Stars 37, Repos 9, followers 18" src="profile/cards/stats-light.svg"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" alt="Sample data: Languages by bytes: JavaScript 38%, HTML 28%, CSS 19%, PHP 15%" src="profile/cards/languages-light.svg"></picture></p>
 
-## 02 / Toolkit
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" alt="Sample data: 1371 contributions, current streak 2, longest 19 days" src="profile/cards/streak-light.svg"></picture></p>
 
-**Frontend** &nbsp; HTML · CSS · JavaScript · React  
-**Backend & data** &nbsp; PHP · MySQL  
-**Tools & automation** &nbsp; VS Code · Git · n8n · WordPress · Elementor
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img width="100%" alt="Selected repositories" src="profile/cards/projects-light.svg"></picture></p>
 
-## 03 / GitHub activity
+<p align="center"><a href="https://github.com/mralizade88/first-team-website"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-0-dark.svg"><img width="49%" alt="first-team-website: A multi-page team website with services, work and contact pages. (HTML)" src="profile/cards/project-0-light.svg"></picture></a> <a href="https://github.com/mralizade88/mralizade88"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img width="49%" alt="mralizade88: My profile README, built from animated SVG cards and GitHub data. (JavaScript)" src="profile/cards/project-1-light.svg"></picture></a></p>
 
-[Explore my repositories ↗](https://github.com/mralizade88?tab=repositories)
+<p align="center"><a href="https://www.instagram.com/mr_alizade_programmer/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-instagram-dark.svg"><img width="23%" alt="Instagram" src="profile/cards/link-instagram-light.svg"></picture></a> <a href="https://github.com/mralizade88"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-github-dark.svg"><img width="23%" alt="GitHub" src="profile/cards/link-github-light.svg"></picture></a> <a href="mailto:mr.alizade.programmer@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-email-dark.svg"><img width="23%" alt="Email" src="profile/cards/link-email-light.svg"></picture></a> <a href="https://t.me/aliz_88"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-telegram-dark.svg"><img width="23%" alt="Telegram" src="profile/cards/link-telegram-light.svg"></picture></a></p>
 
-<!-- activity -->
-<!-- /activity -->
-
-## 04 / Contact
-
-**Open to work.** If you need a website or want to automate a repetitive task, tell me what you're working on.
-
-[Email](mailto:mr.alizade.programmer@gmail.com) &nbsp; / &nbsp; [Telegram](https://t.me/aliz_88) &nbsp; / &nbsp; [Instagram](https://www.instagram.com/mr_alizade_programmer/)
-
-<img src="assets/push.gif" width="100%" alt="git push origin main — complete">
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img width="100%" alt="git push origin main — Everything up-to-date" src="profile/cards/footer-light.svg"></picture></p>

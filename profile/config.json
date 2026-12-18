@@ -1,0 +1,16 @@
+{
+  "username":"mralizade88", "name":"Abolfazl Alizade", "shortName":"MR ALIZADE",
+  "role":"Web developer exploring automation and AI agents",
+  "location":"Iran", "born":2007, "openToWork":true,
+  "tagline":"I don't just write code. I build experiences.",
+  "photo":"photo.png", "crop":[155,0,710],
+  "about":[["Build a pixel-art GitHub profile with Node.js", "Dec 2026"],["Explore business automation and AI agents with n8n", "Ongoing"],["Publish my first team website on GitHub", "Dec 2026"],["Start learning web development", "~2024"]],
+  "next":"iOS development",
+  "stack":["HTML","CSS","JavaScript","PHP","React","MySQL","VS Code","Git","n8n","WordPress","Elementor"],
+  "projects":[
+    {"name":"first-team-website","url":"https://github.com/mralizade88/first-team-website","description":"A multi-page team website with services, work and contact pages.","language":"HTML","tags":["CSS","JavaScript"]},
+    {"name":"mralizade88","url":"https://github.com/mralizade88/mralizade88","description":"My profile README, built from animated SVG cards and GitHub data.","language":"JavaScript","tags":["Node.js","SVG","Actions"]},
+    null,null
+  ],
+  "links":{"Instagram":"https://www.instagram.com/mr_alizade_programmer/","GitHub":"https://github.com/mralizade88","LinkedIn":"","Email":"mailto:mr.alizade.programmer@gmail.com","Telegram":"https://t.me/aliz_88"}
+}
