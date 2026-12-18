@@ -4,9 +4,9 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img width="100%" alt="HTML, CSS, JavaScript, PHP, React, MySQL, VS Code, Git, n8n, WordPress, Elementor" src="profile/cards/stack-light.svg"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" alt="Sample data: Commits 527, PRs 23, Issues 12, Stars 37, Repos 9, followers 18" src="profile/cards/stats-light.svg"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" alt="Sample data: Languages by bytes: JavaScript 38%, HTML 28%, CSS 19%, PHP 15%" src="profile/cards/languages-light.svg"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" alt="Commits 4, PRs 0, Issues 0, Stars 0, Repos 2, followers 0" src="profile/cards/stats-light.svg"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" alt="Languages by bytes: HTML 41%, CSS 34%, JavaScript 25%" src="profile/cards/languages-light.svg"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" alt="Sample data: 1371 contributions, current streak 2, longest 19 days" src="profile/cards/streak-light.svg"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" alt="7 contributions, current streak 2, longest 2 days" src="profile/cards/streak-light.svg"></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img width="100%" alt="Selected repositories" src="profile/cards/projects-light.svg"></picture></p>
 
