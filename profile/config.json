@@ -3,7 +3,7 @@
   "role":"Web developer exploring automation and AI agents",
   "location":"Iran", "born":2007, "openToWork":true,
   "tagline":"I don't just write code. I build experiences.",
-  "photo":"photo.png", "crop":[155,0,710],
+  "photo":"photo.png", "crop": [0, 0, 1024],
   "about":[["Build a pixel-art GitHub profile with Node.js", "Dec 2026"],["Explore business automation and AI agents with n8n", "Ongoing"],["Publish my first team website on GitHub", "Dec 2026"],["Start learning web development", "~2024"]],
   "next":"iOS development",
   "stack":["HTML","CSS","JavaScript","PHP","React","MySQL","VS Code","Git","n8n","WordPress","Elementor"],
